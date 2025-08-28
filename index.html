@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmetic site</title>
+    <link rel="stylesheet" href="cosmetic.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- fontawesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- google fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@400..700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+QLD:wght@100..400&display=swap" rel="stylesheet">
+<!-- tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="overflow-x-hidden">
+ <div class="container-fluid">
+  <!-- Navigation -->
+  <nav class="flex px-4 py-3 items-center justify-between bg-pink-100">
+    <img width="130px" src="./cosmeticimages/lady_logo-removebg-preview.png" alt="">
+    <ul class="flex items-center font-bold font-serif max-md:flex-col max-md:w-full max-md:items-center max-md:mt-3">
+      <li class="list-none px-6"><a href="#home" class="hover:text-pink-700">HOME</a></li>
+      <li class="list-none px-6"><a href="#about" class="hover:text-pink-700">ABOUT</a></li>
+      <li class="list-none px-6"><a href="#shop" class="hover:text-pink-700">BRANDS</a></li>
+      <li class="list-none px-6"><a href="#bestseller" class="hover:text-pink-700">BEST SELLER</a></li>
+      <li class="list-none px-6"><a href="#contact" class="hover:text-pink-700">CONTACT</a></li>
+    </ul>
+    <div class="ps-2 max-md:w-full max-md:justify-center max-md:mt-3">
+      <a href="" class="px-3"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href=""  class="px-3"><i class="fa-solid fa-heart"></i></a>
+      <a href=""  class="px-3"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href=""  class="px-3"><i class="fa-solid fa-bell"></i>
+  </a>
+    </div>
+  </nav>
+<!-- home -->
+<div id="home" class="bg-[url('cosmeticimages/girlyy.jpg')] bg-cover bg-center min-h-screen">
+<h1 class="font-extrabold text-[75px] py-10 font-serif animate__animated animate__backInUp">Spotless Beauty <br> For Your <br>Healthy Skin
+</h1>
+<button data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000"><a href="" class="font-bold ml-5 text-[20px] border border-black hover:bg-pink-300 p-2 font-serif">Shop Now</a></button>
+</div>
+<!-- shop by category -->
+<h1 data-aos="flip-left" class="font-serif font-bold text-center mb-1 mt-10 text-[30px] ">Shop by Category</h1>
+<div class="category grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 mt-12 px-6">
+<div class="text-center transition-transform duration-300 hover:scale-130">
+  <img class="w-32 h-32 object-cover rounded-full"  src="https://i.pinimg.com/1200x/7c/7f/c5/7c7fc5bc7f619200e227ea375b87cc59.jpg" alt="">
+  <h3 class="mt-2 font-semibold">Skincare</h3>
+</div>
+<div class="text-center transition-transform duration-300 hover:scale-130">
+  <img class="w-32 h-32 object-cover rounded-full"  src="https://i.pinimg.com/1200x/a9/3f/91/a93f915b17bdd977a3fb7f480bdbc0af.jpg" alt="">
+  <h3 class="mt-2 font-semibold">Haircare</h3>
+</div>
+<div class="text-center transition-transform duration-300 hover:scale-130">
+  <img class="w-32 h-32 object-cover rounded-full"  src="https://i.pinimg.com/1200x/77/5d/ad/775dadc824b8410ddea73acd0111e94d.jpg" alt="">
+  <h3 class="mt-2 font-semibold">Bodycare</h3>
+</div>
+<div class="text-center transition-transform duration-300 hover:scale-130">
+  <img class="w-32 h-32 object-cover rounded-full"  src="https://i.pinimg.com/736x/1d/77/8b/1d778b812b44709aa328f4cd23e32dae.jpg" alt="">
+  <h3 class="mt-2 font-semibold">Makeup</h3>
+</div>
+<div class="text-center transition-transform duration-300 hover:scale-130">
+  <img class=" w-32 h-32 object-cover rounded-full"  src="https://i.pinimg.com/736x/89/31/29/8931298dcaff22d2dfe2487143397320.jpg" alt="">
+  <h3 class="mt-2 font-semibold">Perfumes</h3>
+</div>
+<div class="text-center transition-transform duration-300 hover:scale-130">
+  <img class="w-32 h-32 object-cover rounded-full"  src="https://i.pinimg.com/1200x/9f/b1/18/9fb118d3d637cf3ac9bba3343ac52e69.jpg" alt="">
+  <h3 class="mt-2 font-semibold">Combos</h3>
+</div>
+   </div>
+<!-- offer banner -->
+<div data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000" class="offerbanner grid grid-cols-1 md:grid-cols-2 items-center gap-10 p-6 md:p-8 bg-red-100 mt-10 min-h-[300px]">
+  <div class="text-center md:text-left">
+    <h1 class="font-bold text-3xl md:text-5xl leading-snug mt-3 md:mt-10 mb-5">
+      Super Saver Beauty Sale <br>
+      Upto 50%-70% Off
+    </h1>
+    <p class="font-serif font-semibold text-2xl ml-15 text-gray-700">Jan 1 to Jan 31st</p>
+    <a href="#" class="inline-block font-bold text-[18px] md:text-[20px] border p-2 px-5 font-serif mt-4 md:ml-30 transition duration-300 hover:bg-red-200 mb-0">
+      Explore
+    </a>
+  </div>
+  <div class="flex justify-center md:justify-end ">
+    <img src="./cosmeticimages/combooo-removebg-preview.png" alt="Beauty Sale" class="w-40 md:w-72 lg:w-96 object-contain mt-30">
+    <img src="./cosmeticimages/bannergirl-removebg-preview.png" alt="" class="w-40 md:w-72 lg:w-96 object-contain -mr-10">
+  </div>
+</div>
+<!-- video -->
+<video class="w-full h-[300px] md:h-[500px] rounded-xl object-cover mt-5" 
+       src="cosmeticimages/girl video.mp4" autoplay loop muted>
+</video>
+
+<!-- Best seller -->
+<h1 id="bestseller" data-aos="flip-left" class="font-serif font-bold text-center mb-10 mt-15 text-4xl mt-10">Best Sellers</h1>
+<div  class="cosmeticsss bg-pink-100 p-5">
+      <!-- row1 -->
+      <div class="grid grid-cols-2  lg:grid-cols-5 gap-6">
+        <div class="products  p-2  text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain" src="https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/381295/faces-canada-all-day-hydra-matte-foundation-3-in-1-foundation-moisturizer-spf-30-24-hr-aloe-hydration-and-vitamin-c-10hr-long-wear-medium-to-high-buildable-coverage-warm-sand-18ml_1_display_1754316620_8a1166a0.jpg" alt="">
+         <h3 class="font-serif font-semibold -ml-3">Faces Canada 3 in 1 Foundation</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹599</a>
+        </div>
+        <div  class="products p-2  text-center items-center bg-white " >
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain" src="https://i.pinimg.com/736x/c9/e7/1e/c9e71e3bcfbaa598792ba1d1e41ebdd8.jpg" alt="">
+         <h3 class="font-serif font-semibold">Maybline Newyork Lipstick</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹499</a>
+        </div>
+         <div class="products  p-2 text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain" src="https://i.pinimg.com/1200x/a9/95/31/a9953177a384ae315cae9d9fb02babc5.jpg" alt="">
+         <h3 class="font-serif font-semibold">Rosemary hair spray</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹350</a>
+        </div>
+      <div  class="products  p-2 text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain" src="https://i.pinimg.com/1200x/68/03/b9/6803b93dd97751a656e0c1ce7891d384.jpg" alt="">
+         <h3 class="font-serif font-semibold">Nybae strobe cream</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹199</a>
+        </div>
+        <div  class="products  p-2 text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain" src="https://i.pinimg.com/736x/c7/04/b8/c704b84bcebd3a2d2a4b2ffef5b093fd.jpg" alt="">
+         <h3 class="font-serif font-semibold">Fitme Foundation</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹249</a>
+        </div>
+      </div>
+    <!-- row2 -->
+      <div class="grid grid-cols-2  lg:grid-cols-5 gap-6 mt-10">
+        <div  class="products p-2  text-center items-center bg-white ">
+          <img  data-aos="zoom-in" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/736x/0f/93/90/0f939020287d534678083843a6036045.jpg" alt="">
+         <h3 class="font-serif font-semibold">Dermdoc Night Cream</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹499</a>
+        </div>
+        <div  class="products  p-2  text-center items-center bg-white ">
+          <img  data-aos="zoom-in" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/736x/0a/06/ee/0a06ee9c789af14ddfba4be99df1a6e7.jpg" alt="">
+         <h3 class="font-serif font-semibold">Gluta hya vaseline </h3>
+          <a href="" class="text-blue-600 underline">Buy ₹699</a>
+        </div>
+         <div class="products  p-2  text-center items-center bg-white ">
+          <img  data-aos="zoom-in" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/1200x/79/9e/28/799e289473f60f2373e0ecefdaf63472.jpg" alt="">
+         <h3 class="font-serif font-semibold">Miss Dior</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹399</a>
+        </div>
+        <div class="products  p-2 text-center items-center bg-white ">
+          <img  data-aos="zoom-in" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://www.goodvibesonly.in/cdn/shop/files/1_1e6546bc-ec58-492a-b72a-df72500831c3_1400x.jpg?v=1744191368" alt="">
+         <h3 class="font-serif font-semibold">Goodvibes Night Cream</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹189</a>
+        </div>
+        <div  class="products p-2  text-center items-center bg-white ">
+          <img  data-aos="zoom-in" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/736x/b8/aa/5d/b8aa5d03a04fab8908a4ee2f5a855471.jpg" alt="">
+         <h3 class="font-serif font-semibold">Carmesi Deodrant</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹200</a>
+        </div>
+      </div>
+
+  <!-- row3 -->
+      <div class="grid grid-cols-2  lg:grid-cols-5 gap-6 mt-10">
+        <div  class="products  p-2 text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/736x/cc/65/49/cc6549798e9f458455c625eaa1ca6c72.jpg" alt="">
+         <h3 class="font-serif font-semibold">Dermaco Sunscreen</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹459</a>
+        </div>
+        <div  class="products  p-2  text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/736x/86/78/82/867882ecf71419d9f25a592149557477.jpg" alt="">
+         <h3 class="font-serif font-semibold">Simple Facewash</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹299</a>
+        </div>
+         <div  class="products  p-2  text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://i.pinimg.com/1200x/f6/93/00/f69300578c5563bf7bf3fe168bf15051.jpg" alt="">
+         <h3 class="font-serif font-semibold">Dot and Key Moisturizer</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹199</a>
+        </div>
+        <div  class="products  p-2  text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/360911/bblunt-hair-fall-control-shampoo-and-conditioner-combo-for-stronger-hair_1_display_1714038389_3612b788.jpg" alt="">
+         <h3 class="font-serif font-semibold">BBlunt Shampoo & <br> Conditioner Combo</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹650</a>
+        </div>
+        <div  class="products  p-2 text-center items-center bg-white ">
+          <img data-aos="zoom-in-down" class="h-32 md:w-40 md:h-40 mx-auto object-contain"  src="https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/380797/maybelline-new-york-call-me-colossal-kit-mascara-kajal-bold-liner-7_5_display_1738851328_594af5ab.jpg" alt="">
+         <h3 class="font-serif font-semibold">Maybelline NewYork <br>Kit-Mascara+ Kajal+ <br> Bold Liner Combo of 3</h3>
+          <a href="" class="text-blue-600 underline">Buy ₹599</a>
+        </div>
+    </div>
+       </div>
+    <!-- brand product offers -->
+     <h1 id="shop" data-aos="flip-left" class="font-serif font-bold text-center mb-10 mt-10 text-4xl">Top Brand Products</h1>
+<div class="cosmeticsss p-5 gap-10">
+      <!-- row1 -->
+      <div class=" flex flex-wrap  justify-center gap-10 md:justify-between gap-6">
+        <div class="products  p-2  text-center items-center border rounded-xl bg-red-300  ">
+          <img  class="w-60 h-60 ml-3 mx-auto" src="https://m.media-amazon.com/images/I/81-PUI-hdQL._UF350,350_QL80_.jpg" alt="">
+         <h1 class="font-serif  text-2xl ">BUY 2,GET <br>EXTRA 10% OFF</h1>
+         <h4>Upto 35% off on Combos</h4>
+        </div>
+        <div  class="products p-2  text-center items-center border rounded-xl bg-red-300 " >
+          <img  class="w-60 h-60 ml-3 mx-auto" src="https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/388164/dermdoc-combo-kit-of-best-sellers-10-percentage-niacinamide-serum-15-ml-5-percentage-glycolic-acid-underarm-brightening-spray-100-ml-2-percentage-kojic-acid-night-cream-50-g-2-percentage-salicylic-acid-face-wash-120-ml-value-pack_1_display_1729144457_620eeafc.jpg" alt="">
+         <h1 class="font-serif  text-2xl">BUY 2,GET <br>EXTRA 10% OFF</h1>
+          <h4>Upto 35% off on Combos</h4>
+        </div>
+         <div class="products  p-2 text-center items-center border rounded-xl bg-red-300">
+          <img  class="w-60 h-60" src="https://m.media-amazon.com/images/I/61u+m5HTN+L.jpg" alt="">
+         <h1 class="font-serif text-2xl mx-auto">UPTO 30% OFF</h1>
+          <h4>Buy 2,get extra 10% off+ <br>Buy 3,get extra 15% off</h4>
+        </div>
+      <div  class="products  p-2 text-center items-center border rounded-xl bg-red-300">
+          <img  class="w-60 h-60" src="https://m.media-amazon.com/images/I/618C2QRXH2L._UF1000,1000_QL80_.jpg" alt="">
+         <h3 class="font-serif text-2xl mx-auto">FREE GIFT ON ₹399+</h3>
+         <h4>Extra 10% off on ₹499+ <br>upto 30% off</h4>
+        </div>
+      </div>
+      <!-- row2 -->
+      <div class="flex flex-wrap  justify-center gap-10 md:justify-between gap-6 mt-10">
+        <div class="products  p-2  text-center items-center border rounded-xl bg-red-300 ">
+          <img  class="w-60 h-60 ml-7" src="https://rukminim2.flixcart.com/image/704/844/xif0q/highlighter/f/i/l/60-strobe-skin-tint-combo-medium-skin-tone-glowy-korean-skin-original-imah485wkd3z4zys.jpeg?q=90&crop=false" alt="">
+         <h1 class="font-serif  text-2xl mx-auto">BEST SELLING STROBE <br>CREAM AT ₹199</h1>
+         <h4>Upto 45% off on Combos</h4>
+        </div>
+        <div  class="products p-2  text-center items-center border rounded-xl bg-red-300" >
+          <img  class="w-60 h-60 ml-3" src="https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/387764/mamaearth-vitamin-c-cleanse-and-sun-protect-combo-vitamin-c-face-wash-100-ml-vitamin-c-daily-glow-sunscreen-50-g_1_display_1715407153_83f8cea2.jpg" alt="">
+         <h1 class="font-serif  text-2xl mx-auto">BUY 2,GET <br>FLAT 35% OFF</h1>
+          <h4>On entire brand</h4>
+        </div>
+         <div class="products  p-2 text-center items-center border rounded-xl bg-red-300 ">
+          <img  class="w-60 h-60" src="https://d25f87opgd5a05.cloudfront.net/RDS_HTC_Products_479958_image_B657_2424941.png" alt="">
+         <h1 class="font-serif text-2xl mx-auto">UPTO 45% OFF</h1>
+          <h4>Buy 2,get extra 5% off</h4>
+        </div>
+      <div  class="products  p-2 text-center items-center border rounded-xl bg-red-300 ">
+          <img  class="w-60 h-60" src="https://m.media-amazon.com/images/I/51I9vZKAfKL._UF1000,1000_QL80_.jpg" alt="">
+         <h3 class="font-serif text-2xl mx-auto">GET A FREEBIE <br>AT ₹349</h3>
+         <h4>Extra 10% off on ₹599+ <br>upto 30% off</h4>
+        </div>
+      </div>
+    <!-- row3 -->
+      <div class="flex flex-wrap  justify-center gap-10 md:justify-between mt-10 gap-6">
+        <div class="products  p-2  text-center items-center border rounded-xl bg-red-300 ">
+          <img  class="w-60 h-60 ml-7" src="https://media6.ppl-media.com//tr:h-235,w-235,c-at_max,dpr-2,q-40/static/img/product/397338/lakme-perfect-radiance-face-wash-lumi-cream-sunscreen-combo_5_display_1706422442_203ae400.jpg" alt="">
+         <h1 class="font-serif  text-2xl mx-auto">MINIMUM 30% OFF</h1>
+         <h4>On Body Lotion & Moisturizer</h4>
+        </div>
+        <div  class="products p-2  text-center items-center border rounded-xl bg-red-300 " >
+          <img  class="w-60 h-60 ml-3" src="https://images-static.nykaa.com/media/catalog/product/5/7/57436cdMINIM00000209.jpg?tr=w-500" alt="">
+         <h1 class="font-serif  text-2xl mx-auto">BUY 2,GET <br>EXTRA 5% OFF</h1>
+          <h4>On Skincare & Haircare Range <br>+Combos at flat 5% off</h4>
+        </div>
+         <div class="products  p-2 text-center items-center border rounded-xl bg-red-300 ">
+          <img  class="w-60 h-60" src="https://m.media-amazon.com/images/I/61lsJWpRjxL._UF1000,1000_QL80_.jpg" alt="">
+         <h1 class="font-serif text-2xl mx-auto">BUY 2,GET <br>FLAT 40% OFF</h1>
+          <h4>On entire brand</h4>
+        </div>
+      <div  class="products  p-2 text-center items-center border rounded-xl bg-red-300">
+          <img  class="w-60 h-60" src="https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2/static/img/product/383148/alps-goodness-hair-growth-and-nourishment-combo-beetroot-powder-50g-fenugreek-biotin-and-redensyl-anti-hairfall-shampoo-for-all-hair-types-150-ml_7_display_1721814749_2758ed95.jpg" alt="">
+         <h3 class="font-serif text-2xl mx-auto">BUY 2,GET<br>EXTRA 10% OFF</h3>
+         <h4>Upto 30% off on Combos</h4>
+        </div>
+      </div>
+        </div>
+  <!--aboutus -->
+ <section id="about" class=" max-w-7xl mx-auto px-6 py-12 md:py-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-[url('cosmeticimages/about.jpg')] bg-cover bg-center min-h-screen">
+  <div class="text-left max-w-2xl">
+    <h2 data-aos="flip-left" class="text-6xl font-bold text-red-50 font-serif">About Us</h2>
+    <p class="mt-4 md:mt-6 text-white font-serif text-base md:text-lg leading-relaxed">
+      We believe in creating meaningful experiences through products that inspire confidence and joy. Since our inception, our focus has been on innovation, quality, and customer satisfaction. Every product is crafted with precision and care, keeping in mind the evolving needs of our customers. Our mission is to make premium experiences accessible to everyone.
+      <br><br>
+      Over the years, we have built a reputation for reliability, creativity, and integrity. Our dedicated team of professionals works tirelessly to ensure that every product or service we deliver meets the highest standards of excellence. We continuously invest in research, technology, and design to stay ahead of trends and to offer our customers solutions that are not only effective but also future-ready.
+    </p>
+     </div>
+ <div class="grid gap-6">
+  <div class="p-6 bg-white rounded-xl ">
+    <h3 class="text-xl font-bold text-pink-700">🌟 Our Mission</h3>
+    <p class="text-gray-700 mt-2">To deliver innovative, high-quality products that inspire confidence and improve everyday life.</p>
+  </div>
+  <div class="p-6 bg-white rounded-xl">
+    <h3 class="text-xl font-bold text-pink-700">🌟 Our Vision</h3>
+    <p class="text-gray-700 mt-2">To become a globally trusted brand known for creativity, sustainability, and excellence.</p>
+  </div>
+</div>
+</section>
+
+<!-- why choose us -->
+<section class="max-w-6xl mx-auto py-12 px-6 text-center">
+  <h2 data-aos="flip-left" class="text-4xl font-bold mb-8 font-serif">Why Choose Us</h2>
+  <div class="grid grid-cols-1  lg:grid-cols-4 gap-8">
+    <div class="p-6 bg-pink-50 rounded-2xl hover:shadow-lg transition">
+      <div class="text-4xl mb-3">🌸</div>
+      <h3 class="font-semibold text-lg">Natural Ingredients</h3>
+      <p class="text-sm text-black mt-2">Pure, safe & skin-friendly products.</p>
+    </div>
+    <div class="p-6 bg-pink-50 rounded-2xl shadow hover:shadow-lg transition">
+      <div class="text-4xl mb-3">🚚</div>
+      <h3 class="font-semibold text-lg">Free Shipping</h3>
+      <p class="text-sm text-black mt-2">On all orders above ₹999.</p>
+    </div>
+    <div class="p-6 bg-pink-50 rounded-2xl shadow hover:shadow-lg transition">
+      <div class="text-4xl mb-3">🔒</div>
+      <h3 class="font-semibold text-lg">Secure Payment</h3>
+      <p class="text-sm text-black mt-2">Your transactions are 100% safe.</p>
+    </div>
+    <div class="p-6 bg-pink-50 rounded-2xl shadow hover:shadow-lg transition">
+      <div class="text-4xl mb-3">💌</div>
+      <h3 class="font-semibold text-lg">Easy Returns</h3>
+      <p class="text-sm text-black mt-2">7-day return policy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<section id="contact" class="mt-15 bg-pink-200 p-5">
+  <div class="flex flex-col md:flex-row md:justify-between gap-10">
+    <div>
+      <h1 class="font-bold text-xl ml-5 font-serif">LUSHAURA</h1>
+      <p class="font-serif text-black text-lg">Natural, safe & sustainable products <br>that care for you and the planet.</p>
+    </div>
+     <div>
+      <h1 class="font-bold font-serif text-xl">Quick Links</h1>
+      <ul>
+       <li><a href="#" class="font-serif text-lg hover:text-pink-800" >Home</a></li>
+        <li><a href="#" class="font-serif text-lg hover:text-pink-800" >Shop</a></li>
+        <li><a href="#" class="font-serif text-lg hover:text-pink-800">About Us</a></li>
+        <li><a href="#" class="font-serif text-lg hover:text-pink-800">Contact</a></li>
+      </ul>
+    </div>
+     <div>
+        <h1 class="font-bold font-serif text-xl">Other Links</h1>
+        <ul>
+          <li><a href="#" class="font-serif text-lg hover:text-pink-800" >Privacy Policy</a></li>
+          <li><a href="#" class="font-serif text-lg hover:text-pink-800" >Terms of services</a></li>
+          <li><a href="#" class="font-serif text-lg hover:text-pink-800" >Cancellation policy</a></li>
+          <li><a href="#" class="font-serif text-lg hover:text-pink-800" >Easy Return</a></li>
+        </ul>
+     </div>
+     <div>
+    <h1 class="font-bold font-serif text-xl">Contact Us</h1>
+    <p class="font-serif text-lg">"LUSHAURA"Light Street-London,UK</p>
+    <div><i class="fa-solid fa-envelope"></i><span class="font-serif text-lg">support@lushaura.com</span></div>
+    <div><i class="fa-solid fa-phone"></i> <span class="font-serif text-lg">1234567891</span></div>
+     </div>
+<div class="flex text-2xl gap-2">
+  <div class="icon"><a target="_blank" href="https://www.facebook.com/"><i class="fa-brands fa-facebook brands hover:text-pink-800"></i></a></div>
+    <div class="icon"><a target="_blank" href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram brands hover:text-pink-800"></i></a></div>
+    <div class="icon"><a target="_blank" href="https://www.youtube.com/"><i class="fa-brands fa-youtube brands hover:text-pink-800"></i></a></div>
+</div>
+  </div>
+  <div>
+   <hr class=" mt-16">
+    <p class="text-center">&copy; LUSHAURA. All Rights Reserved.</p>
+    <a  href="#" class="flex justify-end  text-2xl font-bold mt-15 text-pink-600"><i class="fas fa-arrow-up"></i></a>
+</div>
+</section>
+ 
+</body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</html>
